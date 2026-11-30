@@ -12,21 +12,21 @@ I'm toozej: a DevOps & Infrastructure engineer, audiophile, mountain fiend, phot
 
 #### ⛏️ What I've been working on
 
-- [toozej/tools](https://github.com/toozej/tools) -  (1 day ago)
-- [toozej/travels](https://github.com/toozej/travels) -  (2 days ago)
-- [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (4 days ago)
-- [toozej/monogo](https://github.com/toozej/monogo) -  (4 days ago)
-- [toozej/git-peak-extended](https://github.com/toozej/git-peak-extended) -  (6 days ago)
-- [toozej/python-starter](https://github.com/toozej/python-starter) -  (7 days ago)
-- [toozej/hugo-themes-pages](https://github.com/toozej/hugo-themes-pages) -  (9 days ago)
-- [toozej/links](https://github.com/toozej/links) -  (9 days ago)
-- [toozej/photos](https://github.com/toozej/photos) -  (14 days ago)
-- [toozej/docker-goatcounter](https://github.com/toozej/docker-goatcounter) -  (14 days ago)
+- [toozej/monogo](https://github.com/toozej/monogo) -  (8 hours ago)
+- [toozej/tools](https://github.com/toozej/tools) -  (2 days ago)
+- [toozej/travels](https://github.com/toozej/travels) -  (3 days ago)
+- [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (5 days ago)
+- [toozej/git-peak-extended](https://github.com/toozej/git-peak-extended) -  (7 days ago)
+- [toozej/python-starter](https://github.com/toozej/python-starter) -  (8 days ago)
+- [toozej/hugo-themes-pages](https://github.com/toozej/hugo-themes-pages) -  (10 days ago)
+- [toozej/links](https://github.com/toozej/links) -  (10 days ago)
+- [toozej/photos](https://github.com/toozej/photos) -  (15 days ago)
+- [toozej/docker-goatcounter](https://github.com/toozej/docker-goatcounter) -  (15 days ago)
 
 #### ⭐ Recently starred repositories
 
+- [bcongdon/wta-mcp](https://github.com/bcongdon/wta-mcp) - An unofficial Washington Trails Association (WTA) MCP server
 - [alanshurafa/Handy](https://github.com/alanshurafa/Handy) - Handy fork with local spoken snippets: map voice phrases to email addresses or saved text. Windows, macOS and Linux.
 - [bluesky-social/slagworks](https://github.com/bluesky-social/slagworks) - Bare-metal provisioning: PXE boot, OS imaging, commissioning, power management, NetBox sync
 - [addy999/luxe](https://github.com/addy999/luxe) - Simple, opinionated RAW photo editor 
 - [murdrae/grmod-grkit-films](https://github.com/murdrae/grmod-grkit-films) - GR Mod 0.8.8 with GRKit&#39;s film looks (incl. hue sectors) built into GR III / IIIx firmware films
-- [Ansub/tv-detox](https://github.com/Ansub/tv-detox) - Make an old Android TV fast again with Claude Code or Codex: a tiny ad-free home screen plus the prompt to clean it up

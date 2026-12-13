@@ -12,14 +12,14 @@ I'm toozej: a DevOps & Infrastructure engineer, audiophile, mountain fiend, phot
 
 #### ⛏️ What I've been working on
 
-- [toozej/links](https://github.com/toozej/links) -  (1 hour ago)
-- [toozej/travels](https://github.com/toozej/travels) -  (1 day ago)
-- [toozej/git-peak-extended](https://github.com/toozej/git-peak-extended) -  (5 days ago)
-- [toozej/python-starter](https://github.com/toozej/python-starter) -  (6 days ago)
-- [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (12 days ago)
-- [toozej/monogo](https://github.com/toozej/monogo) -  (12 days ago)
-- [toozej/EXIFizer](https://github.com/toozej/EXIFizer) -  (13 days ago)
-- [toozej/tools](https://github.com/toozej/tools) -  (14 days ago)
+- [toozej/monogo](https://github.com/toozej/monogo) -  (13 hours ago)
+- [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (13 hours ago)
+- [toozej/python-starter](https://github.com/toozej/python-starter) -  (16 hours ago)
+- [toozej/links](https://github.com/toozej/links) -  (19 hours ago)
+- [toozej/travels](https://github.com/toozej/travels) -  (22 hours ago)
+- [toozej/EXIFizer](https://github.com/toozej/EXIFizer) -  (23 hours ago)
+- [toozej/git-peak-extended](https://github.com/toozej/git-peak-extended) -  (6 days ago)
+- [toozej/tools](https://github.com/toozej/tools) -  (15 days ago)
 
 #### ⭐ Recently starred repositories
 

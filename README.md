@@ -18,9 +18,8 @@ I'm toozej: a DevOps & Infrastructure engineer, audiophile, mountain fiend, phot
 - [toozej/vncaa](https://github.com/toozej/vncaa) -  (1 day ago)
 - [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (2 days ago)
 - [toozej/monogo](https://github.com/toozej/monogo) -  (2 days ago)
-- [toozej/python-starter](https://github.com/toozej/python-starter) -  (2 days ago)
+- [toozej/python-starter](https://github.com/toozej/python-starter) -  (3 days ago)
 - [toozej/EXIFizer](https://github.com/toozej/EXIFizer) -  (3 days ago)
-- [toozej/git-peak-extended](https://github.com/toozej/git-peak-extended) -  (8 days ago)
 
 #### ⭐ Recently starred repositories
 

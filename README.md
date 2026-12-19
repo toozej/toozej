@@ -12,19 +12,20 @@ I'm toozej: a DevOps & Infrastructure engineer, audiophile, mountain fiend, phot
 
 #### ⛏️ What I've been working on
 
-- [toozej/pebble-darkroom](https://github.com/toozej/pebble-darkroom) -  (2 days ago)
-- [toozej/links](https://github.com/toozej/links) -  (3 days ago)
-- [toozej/travels](https://github.com/toozej/travels) -  (3 days ago)
-- [toozej/vncaa](https://github.com/toozej/vncaa) -  (3 days ago)
-- [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (4 days ago)
-- [toozej/monogo](https://github.com/toozej/monogo) -  (4 days ago)
-- [toozej/python-starter](https://github.com/toozej/python-starter) -  (5 days ago)
-- [toozej/EXIFizer](https://github.com/toozej/EXIFizer) -  (5 days ago)
+- [toozej/sn2ssg-py](https://github.com/toozej/sn2ssg-py) -  (1 day ago)
+- [toozej/pebble-darkroom](https://github.com/toozej/pebble-darkroom) -  (3 days ago)
+- [toozej/links](https://github.com/toozej/links) -  (4 days ago)
+- [toozej/travels](https://github.com/toozej/travels) -  (4 days ago)
+- [toozej/vncaa](https://github.com/toozej/vncaa) -  (4 days ago)
+- [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (5 days ago)
+- [toozej/monogo](https://github.com/toozej/monogo) -  (5 days ago)
+- [toozej/python-starter](https://github.com/toozej/python-starter) -  (6 days ago)
+- [toozej/EXIFizer](https://github.com/toozej/EXIFizer) -  (6 days ago)
 
 #### ⭐ Recently starred repositories
 
+- [ThomasHMD/retro-ingenierie-boitiers](https://github.com/ThomasHMD/retro-ingenierie-boitiers) - Reverse engineering of old digital cameras to get film-look JPEGs straight out of camera: Classic Chrome, Tri-X, Portra, Kodachrome, Hasselblad. Patched firmware (Nikon D40, D200) and looks loaded over USB (Nikon D750 Picture Controls, Pentax 645D Custom Image), with the full method for an AI agent.
 - [bcongdon/wta-mcp](https://github.com/bcongdon/wta-mcp) - An unofficial Washington Trails Association (WTA) MCP server
 - [alanshurafa/Handy](https://github.com/alanshurafa/Handy) - Handy fork with local spoken snippets: map voice phrases to email addresses or saved text. Windows, macOS and Linux.
 - [bluesky-social/slagworks](https://github.com/bluesky-social/slagworks) - Bare-metal provisioning: PXE boot, OS imaging, commissioning, power management, NetBox sync
 - [addy999/luxe](https://github.com/addy999/luxe) - Simple, opinionated RAW photo editor 
-- [murdrae/grmod-grkit-films](https://github.com/murdrae/grmod-grkit-films) - GR Mod 0.8.8 with GRKit&#39;s film looks (incl. hue sectors) built into GR III / IIIx firmware films

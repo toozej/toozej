@@ -12,20 +12,21 @@ I'm toozej: a DevOps & Infrastructure engineer, audiophile, mountain fiend, phot
 
 #### ⛏️ What I've been working on
 
-- [toozej/sn2ssg-py](https://github.com/toozej/sn2ssg-py) -  (1 day ago)
-- [toozej/pebble-darkroom](https://github.com/toozej/pebble-darkroom) -  (3 days ago)
-- [toozej/links](https://github.com/toozej/links) -  (4 days ago)
-- [toozej/travels](https://github.com/toozej/travels) -  (4 days ago)
-- [toozej/vncaa](https://github.com/toozej/vncaa) -  (4 days ago)
-- [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (5 days ago)
-- [toozej/monogo](https://github.com/toozej/monogo) -  (5 days ago)
-- [toozej/python-starter](https://github.com/toozej/python-starter) -  (6 days ago)
-- [toozej/EXIFizer](https://github.com/toozej/EXIFizer) -  (6 days ago)
+- [toozej/links](https://github.com/toozej/links) -  (14 hours ago)
+- [toozej/EXIFizer](https://github.com/toozej/EXIFizer) -  (14 hours ago)
+- [toozej/travels](https://github.com/toozej/travels) -  (22 hours ago)
+- [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (1 day ago)
+- [toozej/tools](https://github.com/toozej/tools) -  (1 day ago)
+- [toozej/monogo](https://github.com/toozej/monogo) -  (1 day ago)
+- [toozej/sn2ssg-py](https://github.com/toozej/sn2ssg-py) -  (2 days ago)
+- [toozej/pebble-darkroom](https://github.com/toozej/pebble-darkroom) -  (4 days ago)
+- [toozej/vncaa](https://github.com/toozej/vncaa) -  (5 days ago)
+- [toozej/python-starter](https://github.com/toozej/python-starter) -  (7 days ago)
 
 #### ⭐ Recently starred repositories
 
+- [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather) - A feature-rich weather app with good visualizations and more than 50 sources.
+- [vladimirgromozdin/rollprep-plugin](https://github.com/vladimirgromozdin/rollprep-plugin) - Auto-crop and straighten 35mm and 120 film scans in Lightroom Classic on Mac and Windows x64 (beta). Local processing, editable crops.
 - [ThomasHMD/retro-ingenierie-boitiers](https://github.com/ThomasHMD/retro-ingenierie-boitiers) - Reverse engineering of old digital cameras to get film-look JPEGs straight out of camera: Classic Chrome, Tri-X, Portra, Kodachrome, Hasselblad. Patched firmware (Nikon D40, D200) and looks loaded over USB (Nikon D750 Picture Controls, Pentax 645D Custom Image), with the full method for an AI agent.
 - [bcongdon/wta-mcp](https://github.com/bcongdon/wta-mcp) - An unofficial Washington Trails Association (WTA) MCP server
 - [alanshurafa/Handy](https://github.com/alanshurafa/Handy) - Handy fork with local spoken snippets: map voice phrases to email addresses or saved text. Windows, macOS and Linux.
-- [bluesky-social/slagworks](https://github.com/bluesky-social/slagworks) - Bare-metal provisioning: PXE boot, OS imaging, commissioning, power management, NetBox sync
-- [addy999/luxe](https://github.com/addy999/luxe) - Simple, opinionated RAW photo editor 

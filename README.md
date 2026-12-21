@@ -12,16 +12,16 @@ I'm toozej: a DevOps & Infrastructure engineer, audiophile, mountain fiend, phot
 
 #### ⛏️ What I've been working on
 
-- [toozej/links](https://github.com/toozej/links) -  (14 hours ago)
-- [toozej/EXIFizer](https://github.com/toozej/EXIFizer) -  (14 hours ago)
-- [toozej/travels](https://github.com/toozej/travels) -  (22 hours ago)
-- [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (1 day ago)
-- [toozej/tools](https://github.com/toozej/tools) -  (1 day ago)
-- [toozej/monogo](https://github.com/toozej/monogo) -  (1 day ago)
-- [toozej/sn2ssg-py](https://github.com/toozej/sn2ssg-py) -  (2 days ago)
-- [toozej/pebble-darkroom](https://github.com/toozej/pebble-darkroom) -  (4 days ago)
-- [toozej/vncaa](https://github.com/toozej/vncaa) -  (5 days ago)
-- [toozej/python-starter](https://github.com/toozej/python-starter) -  (7 days ago)
+- [toozej/python-starter](https://github.com/toozej/python-starter) -  (1 day ago)
+- [toozej/EXIFizer](https://github.com/toozej/EXIFizer) -  (1 day ago)
+- [toozej/links](https://github.com/toozej/links) -  (1 day ago)
+- [toozej/travels](https://github.com/toozej/travels) -  (1 day ago)
+- [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (2 days ago)
+- [toozej/monogo](https://github.com/toozej/monogo) -  (2 days ago)
+- [toozej/tools](https://github.com/toozej/tools) -  (2 days ago)
+- [toozej/sn2ssg-py](https://github.com/toozej/sn2ssg-py) -  (3 days ago)
+- [toozej/pebble-darkroom](https://github.com/toozej/pebble-darkroom) -  (5 days ago)
+- [toozej/vncaa](https://github.com/toozej/vncaa) -  (6 days ago)
 
 #### ⭐ Recently starred repositories
 

@@ -4,23 +4,24 @@ I'm toozej: a DevOps & Infrastructure engineer, audiophile, mountain fiend, phot
 
 #### 👨💻 Repositories I created recently
 
+- [macports](https://github.com/toozej/macports) - 
+- [nix-packages](https://github.com/toozej/nix-packages) - 
 - [hugo-themes-pages](https://github.com/toozej/hugo-themes-pages) - Public example-site demos for Hugo themes, built from private source repositories with GitHub Actions.
 - [RapidRAW-DngLab](https://github.com/toozej/RapidRAW-DngLab) - Camera RAW to DNG file format converter
 - [links](https://github.com/toozej/links) - A Hugo link page using the LucentLink theme deployed to GitHub Pages by GitHub Actions.
-- [hugo-mod-misc](https://github.com/toozej/hugo-mod-misc) - Some useful Hugo Modules.
-- [tabi-transit](https://github.com/toozej/tabi-transit) - Tabi is a Portland-area transit application for iOS and Android. It uses an Expo React Native client and Go services backed by PostgreSQL/PostGIS.
 
 #### ⛏️ What I've been working on
 
-- [toozej/monogo](https://github.com/toozej/monogo) -  (2 hours ago)
-- [toozej/travels](https://github.com/toozej/travels) -  (12 hours ago)
-- [toozej/python-starter](https://github.com/toozej/python-starter) -  (1 day ago)
-- [toozej/EXIFizer](https://github.com/toozej/EXIFizer) -  (1 day ago)
-- [toozej/tools](https://github.com/toozej/tools) -  (3 days ago)
-- [toozej/vncaa](https://github.com/toozej/vncaa) -  (3 days ago)
-- [toozej/links](https://github.com/toozej/links) -  (4 days ago)
-- [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (5 days ago)
-- [toozej/docker-goatcounter](https://github.com/toozej/docker-goatcounter) -  (12 weeks ago)
+- [toozej/monogo](https://github.com/toozej/monogo) -  (5 hours ago)
+- [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (11 hours ago)
+- [toozej/macports](https://github.com/toozej/macports) -  (11 hours ago)
+- [toozej/nix-packages](https://github.com/toozej/nix-packages) -  (11 hours ago)
+- [toozej/pebble-darkroom](https://github.com/toozej/pebble-darkroom) -  (13 hours ago)
+- [toozej/vncaa](https://github.com/toozej/vncaa) -  (20 hours ago)
+- [toozej/links](https://github.com/toozej/links) -  (20 hours ago)
+- [toozej/tabi-transit](https://github.com/toozej/tabi-transit) -  (1 day ago)
+- [toozej/tools](https://github.com/toozej/tools) -  (1 day ago)
+- [toozej/travels](https://github.com/toozej/travels) -  (1 day ago)
 
 #### ⭐ Recently starred repositories
 

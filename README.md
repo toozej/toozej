@@ -12,16 +12,13 @@ I'm toozej: a DevOps & Infrastructure engineer, audiophile, mountain fiend, phot
 
 #### ⛏️ What I've been working on
 
-- [toozej/nix-packages](https://github.com/toozej/nix-packages) -  (1 hour ago)
-- [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (1 hour ago)
-- [toozej/macports](https://github.com/toozej/macports) -  (1 hour ago)
-- [toozej/monogo](https://github.com/toozej/monogo) -  (2 hours ago)
-- [toozej/pebble-darkroom](https://github.com/toozej/pebble-darkroom) -  (1 day ago)
-- [toozej/vncaa](https://github.com/toozej/vncaa) -  (1 day ago)
-- [toozej/links](https://github.com/toozej/links) -  (1 day ago)
-- [toozej/tabi-transit](https://github.com/toozej/tabi-transit) -  (2 days ago)
-- [toozej/tools](https://github.com/toozej/tools) -  (2 days ago)
-- [toozej/travels](https://github.com/toozej/travels) -  (2 days ago)
+- [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (10 hours ago)
+- [toozej/macports](https://github.com/toozej/macports) -  (10 hours ago)
+- [toozej/nix-packages](https://github.com/toozej/nix-packages) -  (10 hours ago)
+- [toozej/vncaa](https://github.com/toozej/vncaa) -  (13 hours ago)
+- [toozej/travels](https://github.com/toozej/travels) -  (13 hours ago)
+- [toozej/links](https://github.com/toozej/links) -  (13 hours ago)
+- [toozej/monogo](https://github.com/toozej/monogo) -  (1 day ago)
 
 #### ⭐ Recently starred repositories
 

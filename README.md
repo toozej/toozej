@@ -12,11 +12,13 @@ I'm toozej: a DevOps & Infrastructure engineer, audiophile, mountain fiend, phot
 
 #### ⛏️ What I've been working on
 
-- [toozej/nix-packages](https://github.com/toozej/nix-packages) -  (6 hours ago)
-- [toozej/macports](https://github.com/toozej/macports) -  (6 hours ago)
-- [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (6 hours ago)
-- [toozej/monogo](https://github.com/toozej/monogo) -  (7 hours ago)
-- [toozej/vncaa](https://github.com/toozej/vncaa) -  (1 day ago)
+- [toozej/links](https://github.com/toozej/links) -  (12 hours ago)
+- [toozej/travels](https://github.com/toozej/travels) -  (12 hours ago)
+- [toozej/monogo](https://github.com/toozej/monogo) -  (1 day ago)
+- [toozej/macports](https://github.com/toozej/macports) -  (1 day ago)
+- [toozej/nix-packages](https://github.com/toozej/nix-packages) -  (1 day ago)
+- [toozej/homebrew-tap](https://github.com/toozej/homebrew-tap) -  (1 day ago)
+- [toozej/vncaa](https://github.com/toozej/vncaa) -  (2 days ago)
 
 #### ⭐ Recently starred repositories
 
